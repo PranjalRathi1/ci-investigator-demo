@@ -6,7 +6,7 @@ from shop import pricing
 
 
 class Cart:
-    """A shopping cart holding items by name."""
+    """A shopping cart holding (price, qty) entries keyed by item name."""
 
     def __init__(self):
         self._items = {}
