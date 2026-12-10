@@ -5,3 +5,5 @@ This repository is a controlled demo target for the CI Failure Investigator: a s
 Run the tests locally with `pytest -rA -v`.
 
 Pricing rules (discounts, tax rounding) live in `shop/pricing.py`.
+
+Pricing rules (discounts, tax rounding) live in `shop/pricing.py`.
