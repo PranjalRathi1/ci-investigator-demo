@@ -13,3 +13,7 @@ def test_free_at_threshold():
 
 def test_free_above_threshold():
     assert shipping_cost(Decimal("750.00")) == Decimal("0.00")
+
+
+def test_flat_fee_just_below_threshold():
+    assert shipping_cost(Decimal("499.99")) == FLAT_FEE
