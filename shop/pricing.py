@@ -21,7 +21,7 @@ def apply_discount(amount, percent):
 
 def calculate_tax(amount, rate):
     """Return the tax on ``amount`` at ``rate``, rounded half-up to cents."""
-    return (amount * rate).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
+    return (amount * rate).quantize(Decimal("0.01"))
 
 
 def calculate_total(items, discount_percent, tax_rate):
