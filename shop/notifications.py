@@ -1,4 +1,4 @@
-"""Order notifications sent through a (simulated) message queue."""
+"""Order notifications, sent through a simulated message queue."""
 
 import random
 import time
