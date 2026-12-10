@@ -1,4 +1,4 @@
-"""Shipping cost rules for shop orders."""
+"""Shipping cost rules for the shop."""
 
 from decimal import Decimal
 
