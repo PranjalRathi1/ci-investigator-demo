@@ -4,7 +4,7 @@ from decimal import Decimal, ROUND_HALF_UP
 
 
 def subtotal(items):
-    """Return the sum of price * qty for all items.
+    """Return the order subtotal: the sum of price * qty over all items.
 
     ``items`` is an iterable of ``(price, qty)`` pairs.
     """
